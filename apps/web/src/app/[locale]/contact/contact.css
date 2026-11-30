@@ -4,6 +4,13 @@
   max-inline-size: 72rem;
 }
 
+@media (max-width: 40rem) {
+  .contact-page,
+  .contact-grid {
+    gap: var(--stack-gap);
+  }
+}
+
 .contact-back {
   justify-self: start;
   font-weight: 600;

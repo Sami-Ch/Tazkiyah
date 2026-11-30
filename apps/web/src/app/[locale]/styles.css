@@ -616,11 +616,11 @@ html:lang(ur) .hero-stats span {
 /* Content rhythm */
 
 .content {
-  padding-block: clamp(3rem, 7vw, 5.5rem) clamp(3.5rem, 8vw, 6rem);
+  padding-block: var(--section-pad) var(--page-pad-end);
 }
 
 .content > * + * {
-  margin-block-start: clamp(3rem, 7vw, 5.5rem);
+  margin-block-start: var(--section-pad);
 }
 
 .content > .bleed + .bleed,
@@ -963,5 +963,38 @@ html:lang(ur) .hero-stats span {
 @media (min-width: 60rem) {
   :root {
     --gutter: 2rem;
+  }
+}
+
+@media (max-width: 40rem) {
+  .hero-inner {
+    gap: 1.5rem;
+    padding-block: 1.75rem;
+  }
+
+  .hero-actions {
+    margin-block-start: 1rem;
+  }
+
+  .hero-stats {
+    margin-block-start: 1.25rem;
+  }
+
+  .trust-strip-inner {
+    gap: 0.75rem;
+    padding-inline: 0;
+  }
+
+  .campus {
+    gap: 1rem;
+  }
+
+  .visit {
+    gap: 1rem;
+    padding: 1rem;
+  }
+
+  .published-page {
+    padding-block: var(--page-pad) 1.75rem;
   }
 }

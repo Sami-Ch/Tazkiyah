@@ -26,6 +26,12 @@
   --shadow-raised: var(--shadow-2);
   --ease-out: cubic-bezier(0.2, 0.7, 0.2, 1);
   --page-max: 75rem;
+  --stack-gap: 1.25rem;
+  --card-pad: 1.6rem 1.5rem 1.7rem;
+  --section-pad: clamp(3rem, 7vw, 5.5rem);
+  --section-pad-bleed: clamp(3.5rem, 8vw, 6rem);
+  --page-pad: clamp(2.5rem, 6vw, 4.5rem);
+  --page-pad-end: clamp(3.5rem, 8vw, 6rem);
   --font-latin:
     system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", sans-serif;
   --font-latin-heading: "Source Serif 4", Georgia, "Times New Roman", serif;
@@ -888,7 +894,7 @@ html:lang(ur) .ui-progress p {
 .public-stack {
   display: grid;
   gap: var(--space-6);
-  padding-block: clamp(2.5rem, 6vw, 4.5rem) clamp(3.5rem, 8vw, 6rem);
+  padding-block: var(--page-pad) var(--page-pad-end);
 }
 
 .staff-stack {
@@ -1272,7 +1278,7 @@ html:lang(ur) .band h2 {
 
 .band-paper {
   background: transparent;
-  padding-block: clamp(3rem, 7vw, 5.5rem);
+  padding-block: var(--section-pad);
 }
 
 .bleed {
@@ -1281,14 +1287,14 @@ html:lang(ur) .band h2 {
   max-inline-size: 100vw;
   margin-inline: calc(50% - 50vw);
   padding-inline: max(var(--gutter), calc((100vw - var(--page-max, 75rem)) / 2));
-  padding-block: clamp(3.5rem, 8vw, 6rem);
+  padding-block: var(--section-pad-bleed);
 }
 
 .programme-cards,
 .quote-cards,
 .kind-cards {
   display: grid;
-  gap: 1.25rem;
+  gap: var(--stack-gap);
   inline-size: 100%;
   margin: 0;
   padding: 0;
@@ -1308,7 +1314,7 @@ html:lang(ur) .band h2 {
   gap: 0.6rem;
   align-content: start;
   min-inline-size: 0;
-  padding: 1.6rem 1.5rem 1.7rem;
+  padding: var(--card-pad);
   border: 1px solid color-mix(in srgb, var(--color-border, #d9d4c7) 70%, transparent);
   border-radius: 1.25rem;
   background: var(--color-surface, #fff);
@@ -2354,41 +2360,94 @@ html:lang(ur) .give-band h2 {
   }
 }
 
-/* Phone quotes: drop the browser blockquote margin and tighten the stack. */
+/* Phone density. Desktop keeps the token values above. */
 @media (max-width: 40rem) {
-  #voices.band-paper {
+  :root {
+    --gutter: 1.125rem;
+    --space-5: 1rem;
+    --space-6: 1.25rem;
+    --space-7: 1.5rem;
+    --stack-gap: 0.875rem;
+    --card-pad: 0.85rem 1rem 0.95rem;
+    --section-pad: 1.5rem;
+    --section-pad-bleed: 1.5rem;
+    --page-pad: 1.5rem;
+    --page-pad-end: 2rem;
+  }
+
+  .band,
+  .faq-layout,
+  .give-band-inner {
     gap: 1rem;
+  }
+
+  .footer-grid,
+  .give-band-inner {
     padding-block: 1.5rem;
   }
 
-  #voices .quote-cards {
-    gap: 0.875rem;
+  :is(ul, ol)[class]:not(.shell) {
+    margin-inline: 0;
+    padding-inline: 0;
   }
 
-  #voices .quote-card {
+  .programme-card,
+  .kind-card,
+  .quote-card,
+  .ui-card,
+  .giving-card,
+  .contact-card,
+  .sign-in-card,
+  .account-head {
+    inline-size: 100%;
+    max-inline-size: none;
+    margin-inline: 0;
+    padding: var(--card-pad);
+  }
+
+  .quote-card {
     margin: 0;
-    gap: 0.45rem;
-    padding: 0.85rem 1rem 0.9rem;
   }
 
-  #voices .quote-mark {
+  .kind-card {
+    padding-block-start: 1.15rem;
+  }
+
+  .quote-card {
+    gap: 0.45rem;
+  }
+
+  .quote-mark {
     inline-size: 1.75rem;
     block-size: 1.75rem;
   }
 
-  #voices .quote-mark svg {
+  .quote-mark svg {
     inline-size: 0.85rem;
     block-size: 0.85rem;
   }
 
-  #voices .quote-card p {
+  .quote-card p {
     font-size: 1.125rem;
     line-height: 1.45;
   }
 
-  html:lang(ur) #voices .quote-card p {
+  html:lang(ur) .quote-card p {
     font-size: 1.2rem;
     line-height: 1.95;
+  }
+
+  h3 {
+    font-size: 1.15rem;
+  }
+
+  html:lang(ur) h3 {
+    font-size: 1.25rem;
+    line-height: 1.55;
+  }
+
+  .timeline > li {
+    padding-block-end: 1.15rem;
   }
 }
 

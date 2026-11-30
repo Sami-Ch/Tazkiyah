@@ -1,10 +1,20 @@
 .donate {
-  padding-block: clamp(2.5rem, 6vw, 4.5rem) clamp(3.5rem, 8vw, 6rem);
+  padding-block: var(--page-pad) var(--page-pad-end);
 }
 
 .donate-heading {
   max-inline-size: 46rem;
   margin-block-end: 2rem;
+}
+
+@media (max-width: 40rem) {
+  .donate-heading {
+    margin-block-end: 1rem;
+  }
+
+  .donate-steps {
+    margin-block-start: 1rem;
+  }
 }
 
 .donate-heading h1 {
