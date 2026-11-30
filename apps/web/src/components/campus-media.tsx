@@ -57,6 +57,12 @@ export function CampusPicture({
         width={photo.width}
         height={photo.height}
         alt={photo.alt[locale]}
+        sizes={
+          lead
+            ? "(min-width: 50rem) 36rem, 94vw"
+            : "(min-width: 50rem) 32rem, 100vw"
+        }
+        style={{ objectFit: "cover" }}
         loading={lead ? "eager" : "lazy"}
         fetchPriority={lead ? "high" : undefined}
         unoptimized

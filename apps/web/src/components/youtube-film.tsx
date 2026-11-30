@@ -32,7 +32,14 @@ export function YouTubeFilm({
       type="button"
       onClick={() => setPlaying(true)}
     >
-      <Image src={poster} alt="" fill unoptimized />
+      <Image
+        src={poster}
+        alt=""
+        fill
+        sizes="(min-width: 64rem) 64rem, 100vw"
+        style={{ objectFit: "cover" }}
+        unoptimized
+      />
       <span>{playLabel}</span>
     </button>
   );
