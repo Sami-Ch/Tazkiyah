@@ -1,5 +1,5 @@
 .community {
-  padding-block: clamp(2rem, 6vw, 4.5rem);
+  padding-block: var(--page-pad);
 }
 
 .community-heading,

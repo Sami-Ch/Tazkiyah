@@ -303,6 +303,13 @@
   }
 }
 
+@media (max-width: 40rem) {
+  .auth-layout {
+    gap: 1rem;
+    padding-block: 1.25rem 1.75rem;
+  }
+}
+
 @media (max-width: 59.99rem) {
   .auth-panel {
     gap: 0.9rem;

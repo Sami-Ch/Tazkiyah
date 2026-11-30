@@ -1,7 +1,14 @@
 .giving-causes {
   display: grid;
   gap: clamp(1.25rem, 3vw, 2.5rem);
-  padding-block: clamp(2.5rem, 6vw, 4.5rem) clamp(3.5rem, 8vw, 6rem);
+  padding-block: var(--page-pad) var(--page-pad-end);
+}
+
+@media (max-width: 40rem) {
+  .giving-causes,
+  .giving-grid {
+    gap: var(--stack-gap);
+  }
 }
 
 .giving-back {

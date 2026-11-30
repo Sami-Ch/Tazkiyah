@@ -3,6 +3,12 @@
   padding-block: clamp(2.5rem, 7vw, 5rem);
 }
 
+@media (max-width: 40rem) {
+  .private-trail {
+    padding-block: var(--page-pad);
+  }
+}
+
 body:has(.private-trail) .language-switch,
 .private-trail:has(noscript p) .trail-client {
   display: none;
