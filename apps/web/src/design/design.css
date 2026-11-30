@@ -2354,6 +2354,44 @@ html:lang(ur) .give-band h2 {
   }
 }
 
+/* Phone quotes: drop the browser blockquote margin and tighten the stack. */
+@media (max-width: 40rem) {
+  #voices.band-paper {
+    gap: 1rem;
+    padding-block: 1.5rem;
+  }
+
+  #voices .quote-cards {
+    gap: 0.875rem;
+  }
+
+  #voices .quote-card {
+    margin: 0;
+    gap: 0.45rem;
+    padding: 0.85rem 1rem 0.9rem;
+  }
+
+  #voices .quote-mark {
+    inline-size: 1.75rem;
+    block-size: 1.75rem;
+  }
+
+  #voices .quote-mark svg {
+    inline-size: 0.85rem;
+    block-size: 0.85rem;
+  }
+
+  #voices .quote-card p {
+    font-size: 1.125rem;
+    line-height: 1.45;
+  }
+
+  html:lang(ur) #voices .quote-card p {
+    font-size: 1.2rem;
+    line-height: 1.95;
+  }
+}
+
 @media (min-width: 600px) {
   .nav-toggle-label {
     display: none;
