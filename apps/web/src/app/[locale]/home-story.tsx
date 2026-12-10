@@ -24,7 +24,9 @@ const steps = [
   ["story.flow4Title", "story.flow4Body"],
 ] as const;
 const programmeKeys = [
-  ["education", "story.educationTitle", "story.educationBody", true],
+  ["asri", "story.asriTitle", "story.asriBody", false],
+  ["hifz", "story.hifzTitle", "story.hifzBody", false],
+  ["nazra", "story.nazraTitle", "story.nazraBody", false],
   ["meals", "story.mealsTitle", "story.mealsBody", false],
   ["clinic", "story.clinicTitle", "story.clinicBody", false],
   ["orphans", "story.orphansTitle", "story.orphansBody", false],

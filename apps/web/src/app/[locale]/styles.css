@@ -266,9 +266,9 @@ html:lang(ur) .hero {
 
 html:lang(ur) .hero h1 {
   font-size: clamp(2.35rem, 1.4rem + 4.6vw, 4.1rem);
-  line-height: 1.9;
+  line-height: 2.6;
   letter-spacing: 0;
-  padding-block: 0.15em 0.05em;
+  padding-block: 0.12em;
 }
 
 .hero-eyebrow {
@@ -296,7 +296,7 @@ html:lang(ur) .hero h1 {
 
 html:lang(ur) .hero-tagline {
   font-style: normal;
-  line-height: 1.9;
+  line-height: 2.6;
 }
 
 .hero-summary {
@@ -407,6 +407,7 @@ html:lang(ur) .hero-stats bdi {
 
 html:lang(ur) .hero-stats span {
   font-size: 0.95rem;
+  line-height: 1.9;
 }
 
 .hero-visual {

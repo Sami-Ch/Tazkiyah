@@ -72,12 +72,45 @@ body {
 
 html:lang(ur) :is(h1, h2) {
   font-family: var(--font-urdu-heading);
-  line-height: 2;
+  line-height: 2.6;
 }
 
 html:lang(ur) h3 {
   font-size: 1.5rem;
-  line-height: 1.6;
+  line-height: 2.6;
+}
+
+/*
+  Noto Nastaliq Urdu draws dots and tails outside a Latin em box.
+  A short line box lets that ink spill into the next line or get
+  sliced by a parent with overflow clipping. 2.6 keeps the ink
+  inside the line box on headings, and on the paragraphs that use
+  the same face.
+*/
+html:lang(ur) :is(
+  h1,
+  h2,
+  h3,
+  h4,
+  .hero h1,
+  .hero-tagline,
+  .give-band h2,
+  .quote-card p,
+  .verse blockquote p,
+  .wordmark strong,
+  .footer-name,
+  .footer-tagline,
+  .auth-brand strong,
+  .auth-tagline,
+  .account-grid strong,
+  .donate-summary dd,
+  .money-pair dd,
+  .wall-row .ui-amount,
+  .staff-stats bdi
+) {
+  line-height: 2.6;
+  overflow: visible;
+  text-wrap: pretty;
 }
 
 /* Urdu never uses italics. */
@@ -1325,13 +1358,16 @@ html:lang(ur) .band h2 {
 .quote-card p,
 .kind-card h3 {
   margin: 0;
+  max-inline-size: 100%;
 }
 
 .programme-card p,
 .kind-card p,
 .quote-role {
   margin: 0;
+  max-inline-size: 100%;
   color: var(--color-text-muted, var(--muted));
+  overflow-wrap: break-word;
   text-wrap: pretty;
 }
 
@@ -1562,7 +1598,7 @@ html:lang(ur) .band h2 {
 
 html:lang(ur) .verse blockquote p:not(.verse-arabic) {
   font-style: normal;
-  line-height: 2;
+  line-height: 2.6;
 }
 
 .verse cite {
@@ -1611,7 +1647,7 @@ html:lang(ur) .verse blockquote p:not(.verse-arabic) {
 html:lang(ur) .quote-card p {
   font-style: normal;
   font-size: 1.35rem;
-  line-height: 2;
+  line-height: 2.6;
 }
 
 .quote-role {
@@ -1747,7 +1783,7 @@ html:lang(ur) .quote-card p {
 html:lang(ur) .give-band h2 {
   font-size: clamp(1.9rem, 1.3rem + 2.4vw, 2.8rem);
   letter-spacing: 0;
-  line-height: 1.8;
+  line-height: 2.6;
 }
 
 .give-band p {
@@ -2434,7 +2470,7 @@ html:lang(ur) .give-band h2 {
 
   html:lang(ur) .quote-card p {
     font-size: 1.2rem;
-    line-height: 1.95;
+    line-height: 2.6;
   }
 
   h3 {
@@ -2442,8 +2478,13 @@ html:lang(ur) .give-band h2 {
   }
 
   html:lang(ur) h3 {
-    font-size: 1.25rem;
-    line-height: 1.55;
+    font-size: 1.35rem;
+    line-height: 2.6;
+  }
+
+  html:lang(ur) .wordmark strong {
+    line-height: 1.8;
+    white-space: normal;
   }
 
   .timeline > li {
@@ -2576,13 +2617,7 @@ html:lang(ur) .give-band h2 {
   }
 
   .programme-cards {
-    grid-template-columns: repeat(4, minmax(0, 1fr));
-  }
-}
-
-@media (min-width: 1200px) {
-  .programme-cards {
-    grid-template-columns: repeat(4, minmax(0, 1fr));
+    grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 }
 
