@@ -7,12 +7,6 @@
  */
 export const samplePublicCopy = [
   {
-    id: "education-curriculum",
-    keys: ["story.educationTitle", "story.educationBody"],
-    replaceBecause:
-      "Hifz and Dars-e-Nizami are not named in the institute records. The student count beside this section is the published home figure.",
-  },
-  {
     id: "quotes",
     keys: [
       "story.quote1",

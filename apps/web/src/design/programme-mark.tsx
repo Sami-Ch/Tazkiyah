@@ -1,9 +1,22 @@
 const marks = {
-  education: (
+  asri: (
     <>
       <path d="M12 28 32 18 52 28 32 38Z" />
       <path d="M18 32v10c4 4 24 4 28 0V32" />
       <path d="M52 28v16" />
+    </>
+  ),
+  hifz: (
+    <>
+      <path d="M16 22h32v24H16z" />
+      <path d="M32 22v24" />
+      <path d="M22 30h8M34 30h8M22 36h8M34 36h8" />
+    </>
+  ),
+  nazra: (
+    <>
+      <path d="M18 20h28v28H18z" />
+      <path d="M24 28h16M24 34h16M24 40h10" />
     </>
   ),
   meals: (
@@ -31,7 +44,7 @@ const marks = {
 export function ProgrammeMark({
   name,
 }: {
-  name: "education" | "meals" | "clinic" | "orphans";
+  name: "asri" | "hifz" | "nazra" | "meals" | "clinic" | "orphans";
 }) {
   return (
     <svg className="programme-mark" viewBox="0 0 64 64" aria-hidden="true">

@@ -52,7 +52,7 @@ export const campusMedia: CampusMedia = {
       ],
       alt: {
         en: "Blue tilework around the arched entrances of Wazir Khan Mosque in Lahore",
-        ur: "لاہور کی مسجد وزیر خان کے محرابی دروازوں کے گرد نیلی کاشی کاری",
+        ur: "لاہور، مسجد وزیر خان: محرابی دروازوں کے گرد نیلی کاشی کاری",
       },
       caption: {
         en: "Wazir Khan Mosque courtyard, Lahore",
@@ -76,7 +76,7 @@ export const campusMedia: CampusMedia = {
       ],
       alt: {
         en: "Painted arches and frescoes in the prayer hall at Wazir Khan Mosque in Lahore",
-        ur: "لاہور کی مسجد وزیر خان کے ہال میں نقش دار محرابیں اور دیواری مصوری",
+        ur: "لاہور، مسجد وزیر خان کا ہال: نقش دار محرابیں اور دیواری مصوری",
       },
       caption: {
         en: "Wazir Khan Mosque prayer hall, Lahore",

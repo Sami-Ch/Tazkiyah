@@ -281,7 +281,7 @@
   },
   "home": {
     "location": "Sahiwal, Punjab",
-    "summary": "Islamic learning, a free daily lunch and a neighbourhood clinic at Jama Masjid Al-Azeem in Sahiwal.",
+    "summary": "Hifz-e-Quran, Nazra Quran, contemporary schooling, a free daily dastarkhwan, and first-aid care at Jama Masjid Al-Azeem in Sahiwal.",
     "explore": "Explore our work",
     "visit": "Find us",
     "emblem": "Markaz Al Azeem emblem",
@@ -290,23 +290,23 @@
   "about": {
     "label": "About the Markaz",
     "heading": "A place to learn, pray and serve",
-    "body": "Founded in 2019, Markaz Al Azeem is a madrasa at Jama Masjid Al-Azeem. Alongside the madrasa’s teaching, the Markaz runs a daily community lunch and a local clinic."
+    "body": "Founded in 2019 at Jama Masjid Al-Azeem, Markaz Al Azeem offers Hifz-e-Quran, Nazra Quran and Asri Taleem. Every day it serves a free lunch at the Al-Azeem Fi Sabeelillah Dastarkhwan, and the Al-Azeem First Aid Free Dispensary cares for people in need."
   },
   "community": {
     "heading": "Our work in Sahiwal",
     "education": {
-      "title": "Islamic education",
-      "body": "Students learn at the madrasa, with residential facilities for those who live on site.",
+      "title": "Education",
+      "body": "Students study Hifz-e-Quran, Nazra Quran and Asri Taleem. Rooms are provided for those who live at the madrasa.",
       "stat": "Students at the madrasa (approx.)"
     },
     "meals": {
-      "title": "Community kitchen",
-      "body": "The kitchen prepares and serves a free lunch every day.",
+      "title": "Al-Azeem Fi Sabeelillah Dastarkhwan",
+      "body": "Every day, people are served lunch free, fi sabeelillah, for the sake of Allah.",
       "stat": "People served lunch daily"
     },
     "clinic": {
-      "title": "Local clinic",
-      "body": "The clinic sees patients from the surrounding community.",
+      "title": "Al-Azeem First Aid Free Dispensary",
+      "body": "People in need receive first aid, free medicine, and medical advice.",
       "stat": "Patients seen daily on average"
     },
     "label": "Education and service"
@@ -319,21 +319,25 @@
   "story": {
     "missionLabel": "Our purpose",
     "missionHeading": "Learning, prayer, and a meal for whoever comes",
-    "missionBody": "Markaz Al Azeem opened in 2019 at Jama Masjid Al-Azeem, on 92/6-R Road in Sahiwal. Students study at the madrasa, the kitchen serves a free lunch every day, and a clinic sees people from the neighbourhood. A gift is recorded when it arrives, then matched to spending so you can see what it paid for.",
+    "missionBody": "Markaz Al Azeem opened in 2019 at Jama Masjid Al-Azeem, on 92/6-R Road in Sahiwal. Students study Hifz-e-Quran, Nazra Quran and Asri Taleem, and rooms are provided for those who live at the madrasa. Every day the Al-Azeem Fi Sabeelillah Dastarkhwan serves a free lunch, and the Al-Azeem First Aid Free Dispensary gives first aid, free medicine and medical advice to people in need. A gift is recorded when it arrives, then matched to spending so you can see what it paid for.",
     "heroHeadline": "See where your gift is spent.",
-    "heroTagline": "Learning, a daily meal, and care beside Jama Masjid Al-Azeem.",
+    "heroTagline": "Learning, a daily dastarkhwan, and first-aid care beside Jama Masjid Al-Azeem.",
     "chipTraced": "Every rupee traced",
     "chipFees": "No card fees",
     "chipZakat": "Zakat kept separate",
     "programmesLabel": "What a gift keeps open",
     "programmesHeading": "The work of the Markaz",
     "sampleBadge": "Sample",
-    "educationTitle": "Hifz and Dars-e-Nizami",
-    "educationBody": "Students memorise the Qur'an and study the Dars-e-Nizami course, with rooms for those who live at the madrasa.",
-    "mealsTitle": "The daily dastarkhwan",
-    "mealsBody": "The kitchen prepares a free lunch and serves it every day. The number is the institute’s published figure for people served.",
-    "clinicTitle": "The clinic",
-    "clinicBody": "The clinic sees patients from the surrounding area. Donors can support it as a cause. This site does not keep patient records.",
+    "asriTitle": "Asri Taleem",
+    "asriBody": "The Markaz offers Asri Taleem, contemporary schooling.",
+    "hifzTitle": "Hifz-e-Quran",
+    "hifzBody": "Students memorise the Qur'an.",
+    "nazraTitle": "Nazra Quran",
+    "nazraBody": "Students learn nazra, reading the Qur'an from the page.",
+    "mealsTitle": "Al-Azeem Fi Sabeelillah Dastarkhwan",
+    "mealsBody": "Every day, people are served lunch free, fi sabeelillah, for the sake of Allah. The number shown is the figure the institute publishes.",
+    "clinicTitle": "Al-Azeem First Aid Free Dispensary",
+    "clinicBody": "The dispensary gives first aid, free medicine to those in need, and medical advice. Donors can support it as a cause. This site does not keep patient records.",
     "orphansTitle": "Orphan sponsorship",
     "orphansBody": "A sponsor can be matched to a student the institute has recorded as an orphan. Until two staff members sign consent, the sponsor sees a persona, an age and progress notes only. There is no direct contact with the child.",
     "flowLabel": "How a gift moves",
@@ -597,7 +601,7 @@
       "cards": {
         "education": "Education",
         "meals": "Meals",
-        "clinic": "Clinic"
+        "clinic": "Dispensary"
       },
       "labels": {
         "en": "English label",

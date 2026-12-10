@@ -70,18 +70,18 @@ begin
     draft.stock_month, draft.public_receipt, draft.sort_order
   from (values
     ('wheat-stock', 'Wheat stock', 'گندم کا ذخیرہ',
-      'Bulk wheat purchases for the madrasa’s kitchen.', 'مدرسے کے باورچی خانے کے لیے گندم کی تھوک خریداری۔',
+      'Bulk wheat purchases for the madrasa’s kitchen.', 'مدرسے کے باورچی خانے کے لیے گندم کی تھوک خرید۔',
       500000, 3, true, 1),
     ('kitchen-gas', 'Kitchen gas', 'باورچی خانے کی گیس',
-      'Cooking gas for daily meals.', 'روزانہ کھانا پکانے کے لیے گیس۔', 30000, null, true, 2),
+      'Cooking gas for the daily dastarkhwan.', 'روزانہ دسترخوان کے کھانے کے لیے گیس۔', 30000, null, true, 2),
     ('electricity', 'Electricity', 'بجلی',
       'Monthly electricity bills for the madrasa.', 'مدرسے کے ماہانہ بجلی کے بل۔', 40000, null, true, 3),
     ('teacher-salaries', 'Teacher salaries', 'اساتذہ کی تنخواہیں',
       'Monthly salaries for teachers.', 'اساتذہ کی ماہانہ تنخواہیں۔', 250000, null, false, 4),
     ('pharmacy', 'Pharmacy (medicines)', 'دواخانہ',
-      'Medicines for the clinic.', 'کلینک کے لیے ادویات۔', 50000, null, false, 5),
-    ('clinic', 'Clinic', 'کلینک',
-      'The clinic’s running costs and equipment.', 'کلینک کے جاری اخراجات اور آلات۔', null, null, false, 6),
+      'Medicines for the Al-Azeem First Aid Free Dispensary.', 'العظیم فرسٹ ایڈ فری ڈسپنسری کے لیے ادویات۔', 50000, null, false, 5),
+    ('clinic', 'Al-Azeem First Aid Free Dispensary', 'العظیم فرسٹ ایڈ فری ڈسپنسری',
+      'Running costs and equipment for first aid, free medicine and medical advice. This record stores no patient details.', 'ابتدائی طبی امداد، مفت دوا اور طبی مشورے کے جاری اخراجات اور آلات۔ اس اندراج میں مریض کی کوئی تفصیل نہیں۔', null, null, false, 6),
     ('orphan-sponsorship', 'Orphan sponsorship', 'یتیم بچوں کی کفالت',
       'Shared support for meals, clothes and books.', 'کھانے، کپڑوں اور کتابوں کے لیے مشترکہ معاونت۔',
       40000, null, false, 7)
